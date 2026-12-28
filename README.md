@@ -1,2 +1,2 @@
-# scipreneur-app
+# scipreneur-download
 scipreneur-downloads
